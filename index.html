@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saraivas Informática | Desenvolvimento de software</title>
+<meta name="description" content="Desenvolvimento de software e sistemas de gestão para empresas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314342b'/%3E%3Cpath d='M21 10.5c-1-1.800-2.800-2.500-5-2.500-3 0-5 1.500-5 3.800 0 5.400 10.500 2.500 10.500 8.200 0 2.600-2.300 4-5.500 4-2.600 0-4.600-1-5.500-3' fill='none' stroke='%23f2c14e' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root { --tinta: #14342b; --papel: #f4f6f1; --linha: #c9d3ca; --texto: #40564d; --ouro: #f2c14e; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--papel); color: var(--tinta); font: 400 1.0625rem/1.6 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; }
+  .faixa { max-width: 68rem; margin: 0 auto; padding-inline: clamp(1.25rem, 5vw, 3rem); }
+  a { color: inherit; text-underline-offset: .2em; }
+  a:focus-visible { outline: 3px solid var(--ouro); outline-offset: 3px; }
+  header .faixa { display: flex; flex-wrap: wrap; gap: .5rem 2rem; align-items: center; justify-content: space-between; padding-block: 1.5rem; }
+  .nome { font-size: 1.125rem; font-weight: 700; text-decoration: none; }
+  .abertura { padding-block: clamp(3.5rem, 11vw, 8rem); }
+  h1 { max-width: 17ch; font-size: clamp(2.25rem, 6.4vw, 4.5rem); font-weight: 700; line-height: 1.06; letter-spacing: -.03em; text-wrap: balance; }
+  .abertura p { max-width: 36rem; margin-top: 1.5rem; font-size: 1.1875rem; color: var(--texto); }
+  .botao { display: inline-block; margin-top: 2rem; padding: .85rem 1.4rem; border-radius: .5rem; background: var(--tinta); color: #fff; font-weight: 600; text-decoration: none; }
+  .botao:hover { background: #1f4d40; }
+  h2 { font-size: 1.625rem; line-height: 1.2; letter-spacing: -.015em; }
+  .servicos { border-top: 1px solid var(--linha); padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+  dl { margin-top: 2rem; }
+  dl > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: .35rem 2.5rem; padding-block: 1.4rem; border-top: 1px solid var(--linha); }
+  dt { font-size: 1.1875rem; font-weight: 600; line-height: 1.35; }
+  dd { margin: 0; color: var(--texto); }
+  .contato { background: var(--tinta); color: #fff; }
+  .contato .faixa { padding-block: clamp(3rem, 7vw, 5rem); }
+  .contato p { max-width: 34rem; margin-top: .75rem; color: #cfdcd4; }
+  .email { display: inline-block; margin-top: 1.5rem; font-size: clamp(1rem, 4.1vw, 1.625rem); font-weight: 600; text-decoration-color: var(--ouro); overflow-wrap: anywhere; }
+  footer { background: var(--tinta); color: #cfdcd4; font-size: .9375rem; }
+  footer .faixa { padding-block: 1.5rem 2rem; border-top: 1px solid #2f5447; }
+  @media (max-width: 40rem) { dl > div { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="faixa">
+    <a class="nome" href="/">Saraivas Informática</a>
+    <a href="#contato">Contato</a>
+  </div>
+</header>
+<main>
+  <section class="faixa abertura">
+    <h1>Desenvolvimento de software e sistemas de gestão para empresas</h1>
+    <p>Criamos, licenciamos e mantemos programas feitos para a rotina de quem usa. A empresa é conduzida por Carlos Saraiva, com experiência em sistemas de grandes operadoras de telefonia.</p>
+    <a class="botao" href="mailto:carlos.saraiva@saraivasinformatica.com.br">Enviar um e-mail</a>
+  </section>
+  <section class="servicos">
+    <div class="faixa">
+      <h2>O que fazemos</h2>
+      <dl>
+        <div><dt>Software sob encomenda</dt><dd>Programas desenvolvidos a partir do jeito como a empresa trabalha.</dd></div>
+        <div><dt>Licenciamento de programas</dt><dd>Sistemas próprios, ajustados à necessidade de cada cliente.</dd></div>
+        <div><dt>Aplicativos para celular</dt><dd>Aplicativos para Android e iPhone, ligados aos sistemas da empresa.</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="contato" id="contato">
+    <div class="faixa">
+      <h2>Fale com a gente</h2>
+      <p>Conte o que a sua empresa precisa.</p>
+      <a class="email" href="mailto:carlos.saraiva@saraivasinformatica.com.br">carlos.saraiva@saraivasinformatica.com.br</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="faixa">© 2026 Saraivas Informática. Este site não usa cookies nem coleta dados de quem visita.</div>
+</footer>
+</body>
+</html>
